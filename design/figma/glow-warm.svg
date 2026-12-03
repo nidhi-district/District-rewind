@@ -1,0 +1,90 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="521" height="538" viewBox="0 0 521 538" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 2" filter="url(#filter0_f_23_315)">
+<g clip-path="url(#clip0_23_315)">
+<rect width="213" height="230" transform="translate(154 154)" fill="#FEFFD2"/>
+<g id="Vector 30" filter="url(#filter1_f_23_315)">
+<path d="M266 312C212 291 179 306.5 147 269.5V391.5H370.5V380C345.667 359.167 288.741 320.844 266 312Z" fill="url(#paint0_linear_23_315)"/>
+</g>
+<g id="Vector 29" filter="url(#filter2_f_23_315)">
+<path d="M283.238 277.22C213.027 250.177 185.893 260.79 138.5 193L114.736 236.769C134.509 309.406 191 311 233.5 325.5C285.916 343.383 351.297 379.208 380.689 406L380.689 346.724C371.767 335.292 325.597 293.535 283.238 277.22Z" fill="url(#paint1_linear_23_315)"/>
+</g>
+<g id="Vector 28" filter="url(#filter3_f_23_315)">
+<path d="M271.5 218C214 199 191 178 182.5 142L123 146.5C121.833 150.667 120.8 162.9 126 178.5C132.5 198 162.5 238 202.5 257.5C213.833 265.333 245.8 283.1 283 291.5C329.5 302 330.5 316 401.5 344C405.5 339.167 412.9 312.5 408.5 288.5C403 258.5 329 237 271.5 218Z" fill="url(#paint2_linear_23_315)"/>
+</g>
+<g id="Vector 26" filter="url(#filter4_f_23_315)">
+<path d="M335 195C318.129 188.258 237.273 173.14 228.5 135.5L177 139C177 142.933 178.62 153.607 185.098 164.843C193.196 178.888 236 219 269.454 232.258C298.491 243.766 367.982 248.551 397 289V232.258C384.178 222.895 348.497 200.393 335 195Z" fill="#117FAE"/>
+</g>
+<g id="Vector 25" filter="url(#filter5_f_23_315)">
+<path d="M302.127 199.441C294.069 192.809 240.343 174.118 239 150H376V232C373.09 230.995 365.926 227.297 360.554 220.544C353.838 212.103 310.186 206.074 302.127 199.441Z" fill="#36054E"/>
+</g>
+<g id="Vector 24" filter="url(#filter6_f_23_315)">
+<path d="M343.993 211.524C328.51 196.971 284.752 196.971 276 144H379V222.584C372.492 223.748 356.38 223.166 343.993 211.524Z" fill="#09000E"/>
+</g>
+<g id="Vector 27" filter="url(#filter7_f_23_315)">
+<path d="M356.993 233.524C341.51 218.971 297.752 218.971 289 166H392V244.584C385.492 245.748 369.38 245.166 356.993 233.524Z" fill="#09000E" fill-opacity="0.38"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_23_315" x="0" y="0" width="521" height="538" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="77" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<filter id="filter1_f_23_315" x="127" y="249.5" width="263.5" height="162" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<filter id="filter2_f_23_315" x="104.736" y="183" width="285.953" height="233" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<filter id="filter3_f_23_315" x="102.052" y="122" width="327.8" height="242" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<filter id="filter4_f_23_315" x="151" y="109.5" width="272" height="205.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="13" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<filter id="filter5_f_23_315" x="213" y="124" width="189" height="134" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="13" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<filter id="filter6_f_23_315" x="250" y="118" width="155" height="131" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="13" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<filter id="filter7_f_23_315" x="263" y="140" width="155" height="131" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="13" result="effect1_foregroundBlur_23_315"/>
+</filter>
+<linearGradient id="paint0_linear_23_315" x1="266.5" y1="331" x2="243" y2="406" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEDD94"/>
+<stop offset="0.355205" stop-color="#FFEABD"/>
+<stop offset="0.581241" stop-color="#F6F3DF"/>
+<stop offset="0.810437" stop-color="#EDFCFF"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint1_linear_23_315" x1="260" y1="278.5" x2="243" y2="341.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FA7FFD"/>
+<stop offset="1" stop-color="#FFE68E"/>
+</linearGradient>
+<linearGradient id="paint2_linear_23_315" x1="249.5" y1="209.5" x2="217" y2="275.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3A12AC"/>
+<stop offset="0.319168" stop-color="#5F40B7"/>
+<stop offset="0.61409" stop-color="#C31EFB" stop-opacity="0.898233"/>
+<stop offset="1" stop-color="#FD85FF"/>
+</linearGradient>
+<clipPath id="clip0_23_315">
+<rect width="213" height="230" fill="white" transform="translate(154 154)"/>
+</clipPath>
+</defs>
+</svg>

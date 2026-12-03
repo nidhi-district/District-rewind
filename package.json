@@ -1,0 +1,33 @@
+{
+  "name": "district-rewind",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "bundle:native": "npm run build && node scripts/bundle-native.mjs",
+    "clip": "swift scripts/clip.swift design/clip/source.mp4",
+    "plates": "node scripts/render-plates.mjs",
+    "bundle:wrap": "tsc --noEmit && node scripts/bundle-wrap.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/unbounded": "^5.2.8",
+    "@fontsource/bodoni-moda": "^5.2.8",
+    "@fontsource/permanent-marker": "^5.2.8",
+    "@fontsource/space-mono": "^5.2.8",
+    "framer-motion": "^12.23.0",
+    "howler": "^2.2.4",
+    "html-to-image": "^1.11.13",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.12",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0"
+  }
+}

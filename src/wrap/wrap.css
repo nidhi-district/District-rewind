@@ -1,0 +1,82 @@
+html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: #111; }
+body {
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent; -webkit-font-smoothing: antialiased;
+}
+
+.view { position: fixed; top: 0; left: 50%; height: 100%; transform: translateX(-50%); overflow: hidden; background: #1d1d1d; }
+.gl { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .3s; }
+
+/* the 402 × 874 Figma frame, scaled to fill the screen */
+.screen { position: absolute; left: 0; top: 0; width: 402px; height: 874px; transform-origin: 0 0; pointer-events: none; }
+.t { position: absolute; margin: 0; word-break: break-word; }
+.t p { margin: 0; }
+.t .lift { will-change: transform; }
+
+/* three levels, so it's clear what to read first */
+.t .sub { font-size: 17px; font-weight: 500; line-height: 1.36; letter-spacing: 0; color: rgba(255,239,184,.8); }
+.t .head { font-size: 32.399px; font-weight: 700; line-height: 1.16; letter-spacing: -0.324px; color: #fff; }
+.t .hero { font-size: 48.047px; font-weight: 700; line-height: 1.08; letter-spacing: -0.48px; color: #fff; }
+.t p + p { margin-top: 8px; }
+.t .stat { display: flex; align-items: baseline; gap: 12px; }
+.t .stat + .stat { margin-top: 2px; }
+.t .stat .hero { min-width: 84px; }
+.t .hero .unit { font-size: 32.399px; letter-spacing: -0.324px; }
+.t .word { display: inline-block; white-space: nowrap; }
+
+/* rise: words come up one after another once the screen settles */
+.t .w, .t .c {
+  display: inline-block; opacity: 0; transform: translateY(14px); filter: blur(6px);
+  transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1), filter .7s cubic-bezier(.2,.7,.2,1);
+  transition-delay: calc(var(--b, 0ms) + var(--d, 0ms));
+}
+.t.in .w, .t.in .c { opacity: 1; transform: none; filter: none; }
+
+/* letters: characters light up one by one; they stay inline so the font's kerning holds */
+.t.a-letters .c { display: inline; transform: none; filter: blur(4px); transition-duration: .45s, 0s, .45s; }
+/* wave: words spring up through the line */
+.t.a-wave .w { transform: translateY(.6em) scale(.92); transition-duration: .55s, .9s, .5s; transition-timing-function: ease-out, cubic-bezier(.34,1.56,.64,1), ease-out; }
+.t.a-letters.in .c, .t.a-wave.in .w { opacity: 1; transform: none; filter: none; }
+/* fade: the whole line, softly */
+/* (on the inner .lift, so the scroll can still fade the block itself away) */
+.t.a-fade .lift { opacity: 0; filter: blur(8px); transition: opacity .9s ease var(--b, 0ms), filter .9s ease var(--b, 0ms); }
+.t.a-fade.in .lift { opacity: 1; filter: none; }
+/* punch: "YOU" lands with weight */
+.t.a-punch .w { transform: scale(1.45); transform-origin: 50% 70%; transition-duration: .5s, 1s, .6s; transition-timing-function: ease-out, cubic-bezier(.16,1,.3,1), ease-out; }
+.t.a-punch.in .w { transform: none; }
+
+/* numbers and names that animate inside a line */
+.t .fx { font-variant-numeric: tabular-nums; }
+.t .fx.tick { animation: tick .22s cubic-bezier(.2,.7,.2,1); }
+@keyframes tick { from { transform: translateY(.3em); filter: blur(3px); opacity: .4; } }
+
+/* the typed line and its cursor */
+.t .caret { opacity: 0; }
+.t.in .caret { opacity: 1; animation: blink 1.05s steps(1) infinite; }
+.t.in.typing .caret { animation: none; opacity: 1; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* Figma's noise over everything, type included */
+/* the hand clip is drawn through WebGL; the element only has to exist to decode */
+.clipsrc { position: absolute; left: 0; top: 0; width: 2px; height: 2px; opacity: .01; pointer-events: none; }
+
+.grain { position: absolute; inset: 0; background-size: 128px 128px; mix-blend-mode: multiply; image-rendering: pixelated; pointer-events: none; }
+
+/* controls: close top left, share top right, the swipe-down arrow at the bottom */
+.ui {
+  position: absolute; z-index: 2; width: 40px; height: 40px; border: 0; border-radius: 50%; padding: 0;
+  display: grid; place-items: center; color: #fff; cursor: pointer;
+  background: rgba(255,255,255,.1); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.14);
+}
+.ui:active { transform: scale(.94); }
+.ui.close { top: calc(env(safe-area-inset-top, 0px) + 10px); left: 14px; }
+.ui.share { top: calc(env(safe-area-inset-top, 0px) + 10px); right: 14px; }
+.ui.sound { top: calc(env(safe-area-inset-top, 0px) + 10px); right: 62px; }
+.ui.next { left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); width: 48px; height: 48px; margin-left: -24px; animation: bob 2.2s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(5px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .t .w, .t .c, .t.a-punch .w { transform: none; filter: none; transition: opacity .4s; transition-delay: calc(var(--b, 0ms) + var(--d, 0ms)); }
+  .t.in .caret, .ui.next, .t .fx.tick { animation: none; }
+}

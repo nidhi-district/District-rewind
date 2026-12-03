@@ -1,0 +1,49 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="409.549" height="443.521" viewBox="0 0 409.549 443.521" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 2" filter="url(#filter0_f_23_232)">
+<g clip-path="url(#clip0_23_232)">
+<rect width="402" height="435.972" transform="translate(3.77465 3.77465)" fill="#2B2A2A"/>
+<g id="Vector 2" filter="url(#filter1_f_23_232)">
+<path d="M4.43673 456.004C-8.78998 317.734 179.991 175.702 228.088 181.346C276.185 186.99 272.578 315.853 323.08 361.002C358.705 392.851 415.644 448.979 452.517 456.004H466.169C462.046 457.005 457.462 456.946 452.517 456.004H4.43673Z" fill="url(#paint0_radial_23_232)"/>
+</g>
+<g id="Vector 3" filter="url(#filter2_f_23_232)">
+<path d="M19.4894 433.356C7.18044 295.086 182.862 153.054 227.622 158.698C272.382 164.342 269.025 293.205 316.023 338.354C349.175 370.203 402.164 426.331 436.479 433.356H449.183C445.346 434.357 441.08 434.298 436.479 433.356H19.4894Z" fill="url(#paint1_radial_23_232)"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_23_232" x="0" y="0" width="409.549" height="443.521" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.88732" result="effect1_foregroundBlur_23_232"/>
+</filter>
+<filter id="filter1_f_23_232" x="-5.66197" y="171.746" width="481.268" height="294.423" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.71831" result="effect1_foregroundBlur_23_232"/>
+</filter>
+<filter id="filter2_f_23_232" x="-21.1268" y="118.535" width="510.31" height="355.549" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="20" result="effect1_foregroundBlur_23_232"/>
+</filter>
+<radialGradient id="paint0_radial_23_232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(3.77464 429.177) rotate(-76.6625) scale(319.071 535.427)">
+<stop offset="0.112961" stop-color="#EBF7FF" stop-opacity="0.93"/>
+<stop offset="0.250637" stop-color="#91C7FF" stop-opacity="0.770383"/>
+<stop offset="0.369792" stop-color="#1F73FF" stop-opacity="0.770383"/>
+<stop offset="0.493846" stop-color="#003BFF" stop-opacity="0.770383"/>
+<stop offset="0.71875" stop-color="#010F54" stop-opacity="0.877197"/>
+<stop offset="0.885417" stop-color="#01030F"/>
+</radialGradient>
+<radialGradient id="paint1_radial_23_232" cx="0" cy="0" r="1" gradientTransform="matrix(68.4983 -310.465 484.835 123.516 449.183 406.53)" gradientUnits="userSpaceOnUse">
+<stop offset="0.112961" stop-color="#FFCC59"/>
+<stop offset="0.250637" stop-color="#FF8C14"/>
+<stop offset="0.369792" stop-color="#FF5204" stop-opacity="0.95"/>
+<stop offset="0.493846" stop-color="#FF3B00" stop-opacity="0.85"/>
+<stop offset="0.71875" stop-color="#A61F00" stop-opacity="0.3"/>
+<stop offset="0.885417" stop-color="#330900" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_23_232">
+<rect width="402" height="435.972" fill="white" transform="translate(3.77465 3.77465)"/>
+</clipPath>
+</defs>
+</svg>

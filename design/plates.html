@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=402">
+  <title>Rewind plates</title>
+  <style>
+    html, body { margin: 0; background: #000; }
+    .frame { position: relative; width: 402px; height: 874px; overflow: hidden; }
+    .frame > * { position: absolute; }
+    .img img { position: absolute; inset: 0; max-width: none; width: 100%; height: 100%; object-fit: var(--fit, cover); pointer-events: none; display: block; }
+    .glowTop { display: flex; align-items: center; justify-content: center; left: 0; top: -30px; width: 402px; height: 435.972px; }
+    .glowTop .rot { flex: none; transform: rotate(180deg); }
+    .glowTop .blur { position: relative; width: 402px; height: 435.972px; filter: blur(var(--glowBlur, 54px)); opacity: .6; }
+    .glowTop .box { position: absolute; left: 0; top: 0; width: 402px; height: 435.972px; }
+    .glowTop .inset { position: absolute; inset: -0.87% -0.94%; }
+    .glowWarm { width: 213px; height: 230px; }
+    .glowWarm.centre { left: 50%; top: -160px; transform: translateX(-50%); }
+    .glowWarm.corner { left: 0; top: 0; }
+    .glowWarm .inset { position: absolute; inset: -66.96% -72.3%; }
+    .inset img { display: block; max-width: none; width: 100%; height: 100%; }
+    /* the alter-ego card: a dark holographic card with the chrome hand inside it */
+    .card { border-radius: 28px; overflow: hidden; background: linear-gradient(160deg, #2d2270 0%, #15142c 46%, #3d1c55 100%); box-shadow: 0 30px 80px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.18); }
+    .card img { position: absolute; left: -64px; top: 8px; width: 472px; height: 590px; object-fit: cover; }
+    .card .sheen { position: absolute; inset: 0; background: linear-gradient(118deg, transparent 28%, rgba(255,255,255,.10) 42%, rgba(190,170,255,.06) 50%, transparent 62%); }
+    .card .shade { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 52%, rgba(12,10,24,.82) 80%, rgba(12,10,24,.95)); }
+    .t { position: absolute; margin: 0; word-break: break-word; }
+    .t p { margin: 0; }
+    .t .sub { font-size: 17px; font-weight: 500; line-height: 1.36; color: rgba(255,239,184,.8); }
+    .t .head { font-size: 32.399px; letter-spacing: -0.324px; line-height: 1.16; color: #fff; }
+    .t .hero { font-size: 48.047px; letter-spacing: -0.48px; line-height: 1.08; color: #fff; }
+    .t p + p { margin-top: 8px; }
+    .t .stat { display: flex; align-items: baseline; gap: 12px; }
+    .t .stat .hero { min-width: 84px; }
+    .t .hero .unit { font-size: 32.399px; letter-spacing: -0.324px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="./plates.ts"></script>
+</body>
+</html>

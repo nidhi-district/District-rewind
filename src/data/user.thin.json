@@ -1,0 +1,8 @@
+{
+  "user":{"firstName":"Mira","homeLocality":"Delhi","firstDistrictDate":"9 February","firstDistrictVenue":"Diggin"},
+  "totals":{"outings":9,"amountSaved":1120,"topWeekday":"Sunday","topWeekdayPct":44},
+  "dining":{"visits":8,"cuisines":["Italian","North Indian","Japanese"],"topRestaurants":[{"name":"Diggin","visits":3},{"name":"KOKO","visits":2}],"localities":["Chanakyapuri","Saket"],"kmTravelled":32,"biggestTable":4,"condeNastTop50Count":0},
+  "movies":{"count":1,"hours":3,"fdfsCount":0,"lateShows":0},
+  "identity":{"goingOutAge":29,"ageLine":"You always know the order before the menu arrives.","foodCity":"Naples","foodCityLine":"Your blood is 40% mozzarella.","soulPincode":"110021","soulLocality":"Chanakyapuri","spiritAnimal":"Cat","spiritLine":"You go out on your own terms. Usually near a window.","redFlag":"You looked at the menu in the cab, then ordered the usual."},
+  "finale":{"filmTitle":"The Usual Table","filmLine":"A love story in eight dinners, with excellent lighting.","persona":"The Table Loyalist","award":"Most Likely to Know the Menu by Heart","serial":"009112","totalWraps":"1,200,000","prophecy":"an extra seat at your favourite table","untriedLOB":"play"}
+}

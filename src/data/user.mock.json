@@ -1,0 +1,12 @@
+{
+  "user": {"firstName":"Hardik","homeLocality":"Noida","firstDistrictDate":"17 January","firstDistrictVenue":"The Big Chill Café"},
+  "totals": {"outings":84,"amountSaved":12480,"topWeekday":"Saturday","topWeekdayPct":38,"busiestWeek":{"label":"Diwali week","dinners":4,"movies":1,"salon":1}},
+  "dining": {"visits":32,"cuisines":["Italian","North Indian","Japanese","Korean","Thai","Mexican","Lebanese","Chinese","Bengali","South Indian","French","Vietnamese","American","Spanish"],"topRestaurants":[{"name":"The Big Chill Café","visits":8},{"name":"Guppy","visits":5},{"name":"Dramz","visits":4}],"localities":["Noida","Khan Market","Mehrauli","Defence Colony"],"kmTravelled":268,"biggestTable":9,"condeNastTop50Count":3},
+  "movies": {"count":15,"hours":39,"topCinema":{"name":"PVR Director’s Cut","visits":7},"fdfsCount":4,"lateShows":6,"popularMovie":{"title":"Dhurandhar","audience":"1.2 million"}},
+  "shopping": {"visits":9,"topCategory":{"name":"sneaker","stores":5},"malls":["DLF Mall of India","Select CITYWALK","Ambience Mall"],"peakMonth":"October"},
+  "play": {"bookings":14,"hours":22,"topSport":"Padel","sportsTried":["Padel","Badminton","Pickleball"],"earlySlots":2,"calories":7800},
+  "events": {"count":10,"topType":"Stand-up","hoursOfTopType":12,"biggestEvent":{"name":"Lollapalooza India","audience":"30,000"},"activityGenres":["Stand-up","Live music","Pottery"]},
+  "salon": {"sessions":4,"hours":7},
+  "identity": {"goingOutAge":36,"ageLine":"Dinner by 8, home by 10:30, strong opinions about parking. Sharma ji approves.","foodCity":"Naples","foodCityLine":"Your blood is 40% mozzarella.","soulPincode":"110003","soulLocality":"Khan Market","spiritAnimal":"Owl","spiritLine":"Your outings started when everyone else’s ended.","redFlag":"You booked 6 AM badminton. Twice. Who raised you?"},
+  "finale": {"filmTitle":"Kabhi Café Kabhi Cinema","filmLine":"Slow first half, explosive Diwali interval, climax at a 6 AM padel court.","persona":"The After Hours Regular","award":"Most Likely to Say 'Just One Coffee' and Stay for Dinner","serial":"008426","totalWraps":"1,200,000","prophecy":"a table with your name on it and a few nights that go well past last call"}
+}
